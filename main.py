@@ -24,6 +24,9 @@ Verified locally 2026-12-04 in this session:
 MAKEFUN_OUTPUT_DIR=/tmp/out-routers-alibi python3 main.py wrote
 entry.txt with the 130-character line, inside the 1-140 character
 gate.
+
+Gate check: entry is 130 chars, 1 line, inside the 1-140 char gate;
+verified locally 2026-12-04.
 """
 
 import os
